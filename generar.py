@@ -17,6 +17,15 @@ WS = {
 }
 DEF = ("other", True, "")
 
+# Ortoimágenes de IDECA en el proxy de AC3 (MapProxy en ortofotos.ac3.org.co). Bogotá.
+ORTO_URL = "https://ortofotos.ac3.org.co/wmts/%s/webmercator/{zoom}/{x}/{y}.jpeg"
+ORTO = [  # capa, nombre, categoría, licencia, nota
+    ("ideca_2025", "Ortoimagen urbana IDECA 2025", "photo", "CC BY 4.0", "Se puede trazar en OSM. Pon en la fuente: Ortoimagen IDECA 2025 (CC BY 4.0)."),
+    ("ideca_2020", "Ortoimagen urbana IDECA 2020 (solo comparar, no trazar)", "historicphoto", "CC BY-NC-SA", "Licencia no comercial: NO se puede trazar en OSM. Solo para comparar."),
+    ("ideca_2017", "Ortofoto IDECA 2017", "historicphoto", "CC BY-SA 4.0", "Revisa la página de permisos de Colombia en el wiki de OSM antes de trazar."),
+    ("ideca_2014", "Ortofoto IDECA 2014 (solo comparar, no trazar)", "historicphoto", "CC BY-NC", "Licencia no comercial: NO se puede trazar en OSM. Solo para comparar."),
+]
+
 
 def zoom_de_escala(esc):  # escala máxima de GeoServer -> zoom mínimo aproximado (tesela de 256 px)
     z = 0
@@ -28,7 +37,7 @@ def main():
     req = urllib.request.Request(CAPS, headers={"User-Agent": UA})
     raiz = ET.fromstring(urllib.request.urlopen(req, timeout=120).read())
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<!-- Generado por generar.py el %s desde el GeoServer de osm.lat. No editar a mano. -->'
+           '<!-- Generado por generar.py el %s desde el GeoServer de osm.lat y el proxy de ortofotos de AC3. No editar a mano. -->'
            % datetime.date.today().isoformat(),
            '<imagery xmlns="http://josm.openstreetmap.de/maps-1.0">']
     n = 0
@@ -69,6 +78,21 @@ def main():
                   v["southBoundLatitude"], v["westBoundLongitude"], v["northBoundLatitude"], v["eastBoundLongitude"]))
         e.append("  </entry>")
         out += e; n += 1
+    for capa, nom, cat, lic, nota in ORTO:
+        out += ["  <entry>",
+                "    <name>AC3 · %s</name>" % html.escape(nom),
+                "    <id>ac3-ortofotos-%s</id>" % capa.replace("_", "-"),
+                "    <type>tms</type>",
+                "    <url><![CDATA[%s]]></url>" % (ORTO_URL % capa),
+                "    <category>%s</category>" % cat,
+                "    <country-code>CO</country-code>",
+                "    <attribution-text mandatory=\"true\">IDECA - Infraestructura de Datos Espaciales de Bogotá (%s)</attribution-text>" % html.escape(lic),
+                "    <attribution-url>https://www.ideca.gov.co/</attribution-url>",
+                "    <description lang=\"es\">%s Copia en caché de AC3; contacto@ac3.org.co.</description>" % html.escape(nota),
+                "    <max-zoom>22</max-zoom>",
+                '    <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>',
+                "  </entry>"]
+        n += 1
     out.append("</imagery>")
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "capas_ac3.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")

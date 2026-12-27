@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Generado por generar.py el 2026-12-26 desde el GeoServer de osm.lat. No editar a mano. -->
+<!-- Generado por generar.py el 2026-12-27 desde el GeoServer de osm.lat y el proxy de ortofotos de AC3. No editar a mano. -->
 <imagery xmlns="http://josm.openstreetmap.de/maps-1.0">
   <entry>
     <name>AC3 · FlyNorth-ValleDelCauca</name>
@@ -906,5 +906,57 @@
     <country-code>CO</country-code>
     <attribution-text mandatory="true">OSM Notes</attribution-text>
     <bounds min-lat="-85.56780" min-lon="-179.99728" max-lat="85.05479" max-lon="179.92222"/>
+  </entry>
+  <entry>
+    <name>AC3 · Ortoimagen urbana IDECA 2025</name>
+    <id>ac3-ortofotos-ideca-2025</id>
+    <type>tms</type>
+    <url><![CDATA[https://ortofotos.ac3.org.co/wmts/ideca_2025/webmercator/{zoom}/{x}/{y}.jpeg]]></url>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA - Infraestructura de Datos Espaciales de Bogotá (CC BY 4.0)</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Se puede trazar en OSM. Pon en la fuente: Ortoimagen IDECA 2025 (CC BY 4.0). Copia en caché de AC3; contacto@ac3.org.co.</description>
+    <max-zoom>22</max-zoom>
+    <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>
+  </entry>
+  <entry>
+    <name>AC3 · Ortoimagen urbana IDECA 2020 (solo comparar, no trazar)</name>
+    <id>ac3-ortofotos-ideca-2020</id>
+    <type>tms</type>
+    <url><![CDATA[https://ortofotos.ac3.org.co/wmts/ideca_2020/webmercator/{zoom}/{x}/{y}.jpeg]]></url>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA - Infraestructura de Datos Espaciales de Bogotá (CC BY-NC-SA)</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Licencia no comercial: NO se puede trazar en OSM. Solo para comparar. Copia en caché de AC3; contacto@ac3.org.co.</description>
+    <max-zoom>22</max-zoom>
+    <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>
+  </entry>
+  <entry>
+    <name>AC3 · Ortofoto IDECA 2017</name>
+    <id>ac3-ortofotos-ideca-2017</id>
+    <type>tms</type>
+    <url><![CDATA[https://ortofotos.ac3.org.co/wmts/ideca_2017/webmercator/{zoom}/{x}/{y}.jpeg]]></url>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA - Infraestructura de Datos Espaciales de Bogotá (CC BY-SA 4.0)</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Revisa la página de permisos de Colombia en el wiki de OSM antes de trazar. Copia en caché de AC3; contacto@ac3.org.co.</description>
+    <max-zoom>22</max-zoom>
+    <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>
+  </entry>
+  <entry>
+    <name>AC3 · Ortofoto IDECA 2014 (solo comparar, no trazar)</name>
+    <id>ac3-ortofotos-ideca-2014</id>
+    <type>tms</type>
+    <url><![CDATA[https://ortofotos.ac3.org.co/wmts/ideca_2014/webmercator/{zoom}/{x}/{y}.jpeg]]></url>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA - Infraestructura de Datos Espaciales de Bogotá (CC BY-NC)</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Licencia no comercial: NO se puede trazar en OSM. Solo para comparar. Copia en caché de AC3; contacto@ac3.org.co.</description>
+    <max-zoom>22</max-zoom>
+    <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>
   </entry>
 </imagery>
