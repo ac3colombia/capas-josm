@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Genera capas_ac3.xml (fuentes de imágenes de JOSM) a partir del GetCapabilities del GeoServer de osm.lat.
+Uso: python3 generar.py  -> escribe capas_ac3.xml en esta carpeta. AC3 - capítulo de OpenStreetMap en Colombia."""
+import urllib.request, xml.etree.ElementTree as ET, re, html, datetime, os
+
+CAPS = "https://geoserver.osm.lat/geoserver/ows?service=WMS&version=1.3.0&request=GetCapabilities"
+BASE = "https://geoserver.osm.lat/geoserver/%s/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=%s&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+UA = "AC3-capas-josm/1.0 (+https://github.com/ac3colombia/capas-josm)"
+NS = {"w": "http://www.opengis.net/wms", "x": "http://www.w3.org/1999/xlink"}
+
+# Por workspace: categoría de JOSM, si va encima de otra imagen (overlay) y atribución por defecto.
+WS = {
+    "FlyNorth": ("photo", False, "Fly North"),
+    "indoor_fce": ("historicphoto", False, "Planos de evacuación de la UNAL (Wikimedia Commons)"),
+    "osm_notes": ("qa", True, "OSM Notes"),
+    "WaterwayMap": ("qa", True, "WaterwayMap.org"),
+}
+DEF = ("other", True, "")
+
+
+def zoom_de_escala(esc):  # escala máxima de GeoServer -> zoom mínimo aproximado (tesela de 256 px)
+    z = 0
+    while 559082264 / (2 ** z) > esc and z < 24: z += 1
+    return z
+
+
+def main():
+    req = urllib.request.Request(CAPS, headers={"User-Agent": UA})
+    raiz = ET.fromstring(urllib.request.urlopen(req, timeout=120).read())
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<!-- Generado por generar.py el %s desde el GeoServer de osm.lat. No editar a mano. -->'
+           % datetime.date.today().isoformat(),
+           '<imagery xmlns="http://josm.openstreetmap.de/maps-1.0">']
+    n = 0
+    for l in raiz.findall(".//w:Layer/w:Layer", NS):
+        nombre = l.findtext("w:Name", None, NS)
+        if not nombre or ":" not in nombre: continue
+        ws, capa = nombre.split(":", 1)
+        cat, overlay, atr_def = WS.get(ws, DEF)
+        titulo = l.findtext("w:Title", nombre, NS)
+        titulo = re.sub(r"\s*\(IDECA, CC BY 4\.0(, descargada el [0-9-]+)?\)", "", titulo).strip()
+        atr = l.findtext("w:Attribution/w:Title", None, NS) or atr_def
+        atr_url = l.find("w:Attribution/w:OnlineResource", NS)
+        atr_url = atr_url.get("{http://www.w3.org/1999/xlink}href") if atr_url is not None else ""
+        resumen = (l.findtext("w:Abstract", "", NS) or "").strip()
+        bb = l.find("w:EX_GeographicBoundingBox", NS)
+        esc = l.findtext("w:MaxScaleDenominator", None, NS)
+        url = BASE % (urllib.parse.quote(ws), urllib.parse.quote(capa))
+        e = ["  <entry overlay=\"true\">" if overlay else "  <entry>",
+             "    <name>AC3 · %s</name>" % html.escape(titulo),
+             "    <id>ac3-%s</id>" % re.sub(r"[^a-z0-9]+", "-", nombre.lower()).strip("-"),
+             "    <type>wms</type>",
+             "    <url><![CDATA[%s]]></url>" % url,
+             "    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>",
+             "    <category>%s</category>" % cat,
+             "    <country-code>CO</country-code>"]
+        if atr: e.append("    <attribution-text mandatory=\"true\">%s</attribution-text>" % html.escape(atr))
+        if atr_url: e.append("    <attribution-url>%s</attribution-url>" % html.escape(atr_url))
+        if resumen: e.append("    <description lang=\"es\">%s</description>" % html.escape(resumen[:400]))
+        if esc: e.append("    <min-zoom>%d</min-zoom>" % zoom_de_escala(float(esc)))
+        if bb is not None:
+            v = {k: float(bb.findtext("w:" + k, "0", NS)) for k in
+                 ("westBoundLongitude", "eastBoundLongitude", "southBoundLatitude", "northBoundLatitude")}
+            if not (-180 <= v["westBoundLongitude"] <= 180 and -90 <= v["southBoundLatitude"] <= 90
+                    and -180 <= v["eastBoundLongitude"] <= 180 and -90 <= v["northBoundLatitude"] <= 90):
+                print("aviso: caja lat/lon mala en GeoServer, se omite:", nombre)
+            else:
+              e.append('    <bounds min-lat="%.5f" min-lon="%.5f" max-lat="%.5f" max-lon="%.5f"/>' % (
+                  v["southBoundLatitude"], v["westBoundLongitude"], v["northBoundLatitude"], v["eastBoundLongitude"]))
+        e.append("  </entry>")
+        out += e; n += 1
+    out.append("</imagery>")
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "capas_ac3.xml"), "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
+    print("capas:", n)
+
+
+if __name__ == "__main__":
+    import urllib.parse
+    main()

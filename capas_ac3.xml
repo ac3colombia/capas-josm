@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generado por generar.py el 2026-12-26 desde el GeoServer de osm.lat. No editar a mano. -->
+<imagery xmlns="http://josm.openstreetmap.de/maps-1.0">
+  <entry>
+    <name>AC3 · FlyNorth-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026).</description>
+    <bounds min-lat="3.69115" min-lon="-76.53202" max-lat="4.91471" max-lon="-75.67597"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Acueducto - Hidrantes</name>
+    <id>ac3-colombia-acueductobogota-workspace-acueducto-hidrantes</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_AcueductoBogota_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Acueducto-Hidrantes&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Acueducto de Bogotá (EAAB)</attribution-text>
+    <attribution-url>https://www.acueducto.com.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: Empresa de Acueducto y Alcantarillado de Bogotá. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.46814" min-lon="-74.24722" max-lat="4.99199" max-lon="-73.87183"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC - Curvas de Nivel (1:100.000)</name>
+    <id>ac3-colombia-igac-workspace-curva-nivel</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IGAC_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Curva_Nivel&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IGAC</attribution-text>
+    <attribution-url>https://www.igac.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: IGAC. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-21), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.12300" min-lon="-81.73142" max-lat="13.38983" max-lon="-67.13594"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC - Códigos postales</name>
+    <id>ac3-colombia-igac-workspace-c-digos-postales</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IGAC_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=C%C3%B3digos%20postales&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IGAC</attribution-text>
+    <attribution-url>https://www.igac.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: IGAC. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.22789" min-lon="-81.73581" max-lat="13.39477" max-lon="-66.84734"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · DANE - Nombres de municipios</name>
+    <id>ac3-colombia-dane-workspace-dane-nombres-municipios</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_Dane_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=DANE-Nombres_municipios&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">DANE</attribution-text>
+    <attribution-url>https://www.dane.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: DANE. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.19951" min-lon="-81.73000" max-lat="13.38397" max-lon="-66.96369"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Bugalagrande-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-bugalagrande-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Bugalagrande-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.19706" min-lon="-76.16551" max-lat="4.21915" max-lon="-76.14881"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Calima-Boleo-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-calima-boleo-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Calima-Boleo-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="3.96260" min-lon="-76.47488" max-lat="3.97585" max-lon="-76.45965"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Calima-Florida2-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-calima-florida2-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Calima-Florida2-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="3.96309" min-lon="-76.42289" max-lat="3.97292" max-lon="-76.41088"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Darien-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-darien-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Darien-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="3.91837" min-lon="-76.49582" max-lat="3.94734" max-lon="-76.47141"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-ElAguila-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-elaguila-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-ElAguila-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.90417" min-lon="-76.04545" max-lat="4.91471" max-lon="-76.03730"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-ElCairo-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-elcairo-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-ElCairo-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.74546" min-lon="-76.22991" max-lat="4.77022" max-lon="-76.20939"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Florida-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-florida-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Florida-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="3.96276" min-lon="-76.43566" max-lat="3.97716" max-lon="-76.42311"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Gaviota-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-gaviota-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Gaviota-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026).</description>
+    <bounds min-lat="3.96416" min-lon="-76.44548" max-lat="3.98955" max-lon="-76.42220"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-LaPaila-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-lapaila-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-LaPaila-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.31383" min-lon="-76.09326" max-lat="4.32553" max-lon="-76.06675"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Mediacanoa-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-mediacanoa-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Mediacanoa-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026).</description>
+    <bounds min-lat="3.90001" min-lon="-76.37738" max-lat="3.90109" max-lon="-76.37624"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Pereira-Centro</name>
+    <id>ac3-flynorth-flynorth-pereira-centro</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Pereira-Centro&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.79711" min-lon="-75.71195" max-lat="4.82269" max-lon="-75.68029"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Pereira-Confamiliar</name>
+    <id>ac3-flynorth-flynorth-pereira-confamiliar</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Pereira-Confamiliar&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.80375" min-lon="-75.68366" max-lat="4.81018" max-lon="-75.67597"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Pereira-Cuba</name>
+    <id>ac3-flynorth-flynorth-pereira-cuba</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Pereira-Cuba&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.78967" min-lon="-75.75098" max-lat="4.81294" max-lon="-75.73036"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Restrepo-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-restrepo-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Restrepo-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="3.81232" min-lon="-76.53202" max-lat="3.82882" max-lon="-76.51542"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Riofrio-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-riofrio-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Riofrio-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.15063" min-lon="-76.29393" max-lat="4.16401" max-lon="-76.28248"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Trujillo-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-trujillo-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Trujillo-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.20371" min-lon="-76.32509" max-lat="4.21853" max-lon="-76.31370"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Vijes-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-vijes-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Vijes-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="3.69115" min-lon="-76.44792" max-lat="3.70724" max-lon="-76.43392"/>
+  </entry>
+  <entry>
+    <name>AC3 · FlyNorth-Zarzal-ValleDelCauca</name>
+    <id>ac3-flynorth-flynorth-zarzal-valledelcauca</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/FlyNorth/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=FlyNorth-Zarzal-ValleDelCauca&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>photo</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Fly North</attribution-text>
+    <description lang="es">Ortofotos © Fly North S.A.S. — flynorthgroup.com (2026)</description>
+    <bounds min-lat="4.38138" min-lon="-76.08217" max-lat="4.40589" max-lon="-76.06183"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Google Open Buildings – Bogotá</name>
+    <id>ac3-buildings-footprints-google-open-buildings-colombia-layer</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Buildings-footprints/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Google%20Open%20Buildings%20Colombia%20layer&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Google Open Buildings, CC BY 4.0 / ODbL</attribution-text>
+    <attribution-url>https://sites.research.google/open-buildings/</attribution-url>
+    <description lang="es">Siluetas de edificios de Google Open Buildings (archivo 8e3 de Bogotá, 2023, copia del GeoServer anterior; pese al nombre, cubre solo Bogotá). Licencia CC BY 4.0 y ODbL. Incluye el campo confidence. Solo se dibujan de cerca (zoom 15 o más). Referencia para mapear en JOSM: no importar sin revisar.</description>
+    <min-zoom>15</min-zoom>
+    <bounds min-lat="-0.00034" min-lon="-79.38041" max-lat="4.93686" max-lon="-73.46505"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Andén</name>
+    <id>ac3-colombia-ideca-workspace-ideca-anden</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Anden&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/16, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.98526" min-lon="-74.36423" max-lat="4.82752" max-lon="-74.01263"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Barrios</name>
+    <id>ac3-colombia-ideca-workspace-ideca-barrios</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Barrios&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA. Licencia CC BY 4.0. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.73067" min-lon="-74.45072" max-lat="4.83683" max-lon="-73.98902"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Calzada</name>
+    <id>ac3-colombia-ideca-workspace-ideca-calzada</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Calzada&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/15, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.78640" min-lon="-74.39798" max-lat="4.83298" max-lon="-73.99142"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Cestas</name>
+    <id>ac3-colombia-ideca-workspace-ideca-cestas</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Cestas&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio serviciospublicos/aseobogota/10, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.88911" min-lon="-74.35967" max-lat="4.82163" max-lon="-74.01614"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Ciclorruta</name>
+    <id>ac3-colombia-ideca-workspace-ideca-ciclorruta</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Ciclorruta&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/18, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.48090" min-lon="-74.21106" max-lat="4.81996" max-lon="-74.02291"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Cine</name>
+    <id>ac3-colombia-ideca-workspace-ideca-cine</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Cine&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio recreaciondeporte/equipamiento/2, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.53290" min-lon="-74.18808" max-lat="4.80688" max-lon="-74.02930"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Colegios</name>
+    <id>ac3-colombia-ideca-workspace-ideca-colegios</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Colegios&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio educacion/infraestructuraeducativa/0, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.82953" min-lon="-74.39335" max-lat="4.82386" max-lon="-74.01617"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Construcción</name>
+    <id>ac3-colombia-ideca-workspace-ideca-construcci-n</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Construcci%C3%B3n&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, servicio 39, descargado el 2026-12-26. Licencia CC BY 4.0. Solo se dibuja de cerca (zoom 16 o más). Para importar a OSM se necesita permiso expreso.</description>
+    <min-zoom>17</min-zoom>
+    <bounds min-lat="3.82136" min-lon="-74.39337" max-lat="4.83232" max-lon="-73.99390"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Cuerpo de Agua</name>
+    <id>ac3-colombia-ideca-workspace-ideca-cuerpoagua</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-CuerpoAgua&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/29, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.77184" min-lon="-74.79736" max-lat="5.23688" max-lon="-72.99675"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Curvas de Nivel</name>
+    <id>ac3-colombia-ideca-workspace-ideca-curvanivel</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-CurvaNivel&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA. Licencia CC BY 4.0. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.72048" min-lon="-74.45542" max-lat="4.83695" max-lon="-73.98627"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Localidades</name>
+    <id>ac3-colombia-ideca-workspace-ideca-localidades</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Localidades&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/48, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.73103" min-lon="-74.44978" max-lat="4.83678" max-lon="-73.98653"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Museos</name>
+    <id>ac3-colombia-ideca-workspace-ideca-museos</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Museos&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio recreaciondeporte/equipamiento/6, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.57679" min-lon="-74.15736" max-lat="4.76365" max-lon="-74.02550"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Notaría</name>
+    <id>ac3-colombia-ideca-workspace-ideca-notar-a</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Notar%C3%ADa&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio sitiosinteres/notarias/0, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.53199" min-lon="-74.18497" max-lat="4.74051" max-lon="-74.02366"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Paraderos</name>
+    <id>ac3-colombia-ideca-workspace-ideca-paraderos</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Paraderos&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/8, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.46837" min-lon="-74.21515" max-lat="4.82043" max-lon="-74.01515"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Paraderos Libros Parque</name>
+    <id>ac3-colombia-ideca-workspace-ideca-paraderos-libros-parque</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Paraderos-Libros-Parque&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA. Licencia CC BY 4.0. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.17246" min-lon="-74.20394" max-lat="4.76732" max-lon="-74.02768"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Placa domiciliaria</name>
+    <id>ac3-colombia-ideca-workspace-ideca-placadomiciliaria</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-PlacaDomiciliaria&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, servicio 34, descargado el 2026-12-26. Licencia CC BY 4.0. Solo se dibuja de cerca (zoom 16 o más). Para importar a OSM se necesita permiso expreso.</description>
+    <min-zoom>17</min-zoom>
+    <bounds min-lat="3.88963" min-lon="-74.36429" max-lat="4.82639" max-lon="-74.01008"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Plaza de Mercado</name>
+    <id>ac3-colombia-ideca-workspace-ideca-plazamercado</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-PlazaMercado&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA. Licencia CC BY 4.0. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.54937" min-lon="-74.16037" max-lat="4.71383" max-lon="-74.06614"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Policía - Cuadrante</name>
+    <id>ac3-colombia-ideca-workspace-ideca-polic-a-cuadrante</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Polic%C3%ADa-cuadrante&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA. Licencia CC BY 4.0. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.44380" min-lon="-74.22358" max-lat="4.83678" max-lon="-73.98653"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Policía - Estaciones</name>
+    <id>ac3-colombia-ideca-workspace-ideca-polic-a-estaciones</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Polic%C3%ADa-estaciones&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA. Licencia CC BY 4.0. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.50101" min-lon="-74.18679" max-lat="4.74154" max-lon="-74.02673"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Puentes</name>
+    <id>ac3-colombia-ideca-workspace-ideca-puentes</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Puentes&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/14, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="3.82412" min-lon="-74.39476" max-lat="4.82974" max-lon="-74.00279"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Punto geodésico</name>
+    <id>ac3-colombia-ideca-workspace-ideca-puntogeod-sico</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-PuntoGeod%C3%A9sico&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/5, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.28986" min-lon="-74.25855" max-lat="4.97723" max-lon="-73.72232"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Separador</name>
+    <id>ac3-colombia-ideca-workspace-ideca-separador</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Separador&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, Mapa de Referencia, MapServer/17, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.47294" min-lon="-74.21178" max-lat="4.82560" max-lon="-74.02224"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IDECA - Turístico</name>
+    <id>ac3-colombia-ideca-workspace-ideca-tur-stico</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IDECA-Tur%C3%ADstico&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio turismo/turismobogota/12, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.38369" min-lon="-74.20441" max-lat="4.79222" max-lon="-74.00761"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC - Departamentos (MGN 2021)</name>
+    <id>ac3-colombia-igac-workspace-igac-departamentos</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IGAC_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC%20Departamentos&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IGAC</attribution-text>
+    <attribution-url>https://www.igac.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: IGAC. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.22941" min-lon="-81.73562" max-lat="13.39473" max-lon="-66.84722"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC - Municipios (2023)</name>
+    <id>ac3-colombia-igac-workspace-igac-municipios</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IGAC_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC%20Municipios&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IGAC</attribution-text>
+    <attribution-url>https://www.igac.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: IGAC. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.22594" min-lon="-81.73562" max-lat="13.39473" max-lon="-66.85689"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC - Ríos y quebradas</name>
+    <id>ac3-colombia-igac-workspace-igac-rios-y-quebradas-layer</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IGAC_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC%20Rios%20y%20quebradas%20layer&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IGAC</attribution-text>
+    <attribution-url>https://www.igac.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: IGAC. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.22594" min-lon="-81.71587" max-lat="13.37173" max-lon="-66.85959"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC-2016-DrenajeSencillo</name>
+    <id>ac3-igac-igac-2016-drenajesencillo</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/igac/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC-2016-DrenajeSencillo&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <bounds min-lat="-4.23444" min-lon="-81.76168" max-lat="13.53072" max-lon="-66.68843"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC-2022-DrenajeDoble</name>
+    <id>ac3-igac-igac-2022-drenajedoble</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/igac/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC-2022-DrenajeDoble&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC-2022-DrenajeSencillo</name>
+    <id>ac3-igac-igac-2022-drenajesencillo</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/igac/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC-2022-DrenajeSencillo&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <bounds min-lat="-4.23386" min-lon="-81.74444" max-lat="13.50864" max-lon="-66.68871"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · IGAC - Nombres administrativos</name>
+    <id>ac3-colombia-igac-workspace-igac-nombres-administrativos</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IGAC_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=IGAC-Nombres_administrativos&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IGAC</attribution-text>
+    <attribution-url>https://www.igac.gov.co/</attribution-url>
+    <description lang="es">Colombia. Fuente: IGAC. Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="-4.24222" min-lon="-81.73305" max-lat="13.39108" max-lon="-66.79641"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · JBB - Árbol patrimonial</name>
+    <id>ac3-colombia-jbb-workspace-jbb-arbolpatrimonial</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_JBB_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=JBB-ArbolPatrimonial&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Jardín Botánico de Bogotá</attribution-text>
+    <attribution-url>https://www.jbb.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: Jardín Botánico de Bogotá (SIGAU). Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.56735" min-lon="-74.17351" max-lat="4.77485" max-lon="-74.02451"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · JBB - Jardinería</name>
+    <id>ac3-colombia-jbb-workspace-jbb-jardineria</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_JBB_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=JBB-Jardineria&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Jardín Botánico de Bogotá</attribution-text>
+    <attribution-url>https://www.jbb.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: Jardín Botánico de Bogotá (SIGAU). Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-21), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.50913" min-lon="-74.20802" max-lat="4.76413" max-lon="-74.02557"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · JBB - Árboles</name>
+    <id>ac3-colombia-jbb-workspace-jbb-rboles</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_JBB_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=JBB-%C3%81rboles&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Jardín Botánico de Bogotá</attribution-text>
+    <attribution-url>https://www.jbb.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: Jardín Botánico de Bogotá (SIGAU). Licencia por verificar [!]. Copia de los datos que servía el GeoServer anterior de osm.lat (archivo de 2026-12-13), recargada por AC3 el 2026-12-26. Para usar en JOSM como referencia; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.17042" min-lon="-74.22131" max-lat="4.82593" max-lon="-74.01227"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Microsoft Building Footprints – Colombia (2026)</name>
+    <id>ac3-buildings-footprints-microsoft-building-footprints-colombia-layer</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Buildings-footprints/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Microsoft%20Building%20Footprints%20Colombia%20layer&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Microsoft Building Footprints, ODbL</attribution-text>
+    <attribution-url>https://github.com/microsoft/GlobalMLBuildingFootprints</attribution-url>
+    <description lang="es">Siluetas de edificios detectadas por Microsoft (Global ML Building Footprints, versión del 3-feb-2026, 232 cuadrículas de Colombia; incluye height y confidence cuando existen). Licencia ODbL. Solo se dibujan de cerca (zoom 15 o más). Referencia para mapear en JOSM: no importar sin revisar.</description>
+    <min-zoom>15</min-zoom>
+    <bounds min-lat="-4.22652" min-lon="-81.73477" max-lat="13.38683" max-lon="-66.86292"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · WaterwayMap ends</name>
+    <id>ac3-waterwaymap-waterwaymap-ends</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/WaterwayMap/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=WaterwayMap%20ends&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">WaterwayMap.org</attribution-text>
+    <bounds min-lat="-84.99387" min-lon="-180.00000" max-lat="83.63229" max-lon="180.00000"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · WaterwayMap loops</name>
+    <id>ac3-waterwaymap-waterwaymap-loops</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/WaterwayMap/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=WaterwayMap%20loops&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">WaterwayMap.org</attribution-text>
+    <bounds min-lat="-32.32647" min-lon="-179.81378" max-lat="74.24986" max-lon="144.52377"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · WaterwayMap rivers2streams</name>
+    <id>ac3-waterwaymap-waterwaymap-rivers2streams</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/WaterwayMap/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=WaterwayMap%20rivers2streams&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">WaterwayMap.org</attribution-text>
+    <bounds min-lat="-55.21615" min-lon="-179.89687" max-lat="79.60629" max-lon="179.50482"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Barrios legalizados – IDECA (CC BY 4.0)</name>
+    <id>ac3-colombia-ideca-workspace-barrios</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=barrios&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio ordenamientoterritorial/barrioslegalizados/0, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.46975" min-lon="-74.21509" max-lat="4.81815" max-lon="-74.01129"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Bibliotecas públicas – IDECA (CC BY 4.0)</name>
+    <id>ac3-colombia-ideca-workspace-bibliotecas</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=bibliotecas&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio educacion/infraestructuraeducativa/2, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.51273" min-lon="-74.20087" max-lat="4.75677" max-lon="-74.02418"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Canecas – IDECA (CC BY 4.0)</name>
+    <id>ac3-colombia-ideca-workspace-canecas</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/Colombia_IDECA_workspace/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=canecas&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>other</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">IDECA, CC BY 4.0</attribution-text>
+    <attribution-url>https://www.ideca.gov.co/</attribution-url>
+    <description lang="es">Bogotá. Fuente: IDECA, servicio espaciopublico/mobiliario/2, descargado el 2026-12-25. Licencia CC BY 4.0. Copia para usar en JOSM; para importar a OSM se necesita permiso expreso.</description>
+    <bounds min-lat="4.50629" min-lon="-74.18508" max-lat="4.78388" max-lon="-74.02132"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Countries and Maritime Areas</name>
+    <id>ac3-osm-notes-countries</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/osm_notes/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=countries&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">OSM Notes</attribution-text>
+    <bounds min-lat="-90.00000" min-lon="-180.00000" max-lat="90.00000" max-lon="180.00000"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Disputed and Unclaimed Areas layer</name>
+    <id>ac3-osm-notes-disputedareas</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/osm_notes/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=disputedareas&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">OSM Notes</attribution-text>
+    <bounds min-lat="-90.00000" min-lon="-180.00000" max-lat="90.00000" max-lon="180.00000"/>
+  </entry>
+  <entry>
+    <name>AC3 · FCE UNAL edificio 310 piso 1 (plano de evacuación)</name>
+    <id>ac3-indoor-fce-fce-310-1</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/indoor_fce/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=fce_310_1&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Planos de evacuación de la UNAL (Wikimedia Commons)</attribution-text>
+    <description lang="es">Plano de evacuación del edificio 310, piso 1, Facultad de Ciencias Económicas UNAL Bogotá. Foto de Wikimedia Commons (File:FCE-310-1-map.jpg), CC BY 4.0. Sin perspectiva y georreferenciado por AC3 en dos partes (ala oeste y resto) sobre la ortofoto IDECA 2025 (25-dic-2026). Precisión 2-3 m; en el auditorio, hasta 5 m.</description>
+    <bounds min-lat="4.63658" min-lon="-74.08148" max-lat="4.63788" max-lon="-74.08040"/>
+  </entry>
+  <entry>
+    <name>AC3 · FCE UNAL edificio 311 piso 1 (plano de evacuación)</name>
+    <id>ac3-indoor-fce-fce-311-1</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/indoor_fce/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=fce_311_1&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Planos de evacuación de la UNAL (Wikimedia Commons)</attribution-text>
+    <description lang="es">Plano de evacuación del edificio 311, piso 1, Facultad de Ciencias Económicas UNAL Bogotá. Foto de Wikimedia Commons (File:FCE-311-1-map.jpg), CC BY 4.0. Sin perspectiva y georreferenciado por AC3 sobre la ortofoto IDECA 2025 (25-dic-2026). Precisión aproximada; uso como guía para mapear indoor en OSM.</description>
+    <bounds min-lat="4.63669" min-lon="-74.08104" max-lat="4.63718" max-lon="-74.08038"/>
+  </entry>
+  <entry>
+    <name>AC3 · FCE UNAL edificio 311 piso 2 (plano de evacuación)</name>
+    <id>ac3-indoor-fce-fce-311-2</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/indoor_fce/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=fce_311_2&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Planos de evacuación de la UNAL (Wikimedia Commons)</attribution-text>
+    <description lang="es">Plano de evacuación del edificio 311, piso 2, Facultad de Ciencias Económicas UNAL Bogotá. Foto de Wikimedia Commons (File:FCE-311-2-map.jpg), CC BY 4.0. Sin perspectiva y georreferenciado por AC3 sobre la ortofoto IDECA 2025 (25-dic-2026). Precisión aproximada; uso como guía para mapear indoor en OSM.</description>
+    <bounds min-lat="4.63676" min-lon="-74.08104" max-lat="4.63716" max-lon="-74.08039"/>
+  </entry>
+  <entry>
+    <name>AC3 · FCE UNAL edificio 311 piso 3 (plano de evacuación)</name>
+    <id>ac3-indoor-fce-fce-311-3</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/indoor_fce/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=fce_311_3&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Planos de evacuación de la UNAL (Wikimedia Commons)</attribution-text>
+    <description lang="es">Plano de evacuación del edificio 311, piso 3, Facultad de Ciencias Económicas UNAL Bogotá. Foto de Wikimedia Commons (File:FCE-311-3-map.jpg), CC BY 4.0. Sin perspectiva y georreferenciado por AC3 sobre la ortofoto IDECA 2025 (25-dic-2026). Precisión aproximada; uso como guía para mapear indoor en OSM.</description>
+    <bounds min-lat="4.63676" min-lon="-74.08104" max-lat="4.63716" max-lon="-74.08039"/>
+  </entry>
+  <entry>
+    <name>AC3 · FCE UNAL edificio 311 piso 4 (plano de evacuación)</name>
+    <id>ac3-indoor-fce-fce-311-4</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/indoor_fce/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=fce_311_4&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>historicphoto</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">Planos de evacuación de la UNAL (Wikimedia Commons)</attribution-text>
+    <description lang="es">Plano de evacuación del edificio 311, piso 4, Facultad de Ciencias Económicas UNAL Bogotá. Foto de Wikimedia Commons (File:FCE-311-4-map.jpg), CC BY 4.0. Sin perspectiva y georreferenciado por AC3 sobre la ortofoto IDECA 2025 (25-dic-2026). Precisión aproximada; uso como guía para mapear indoor en OSM.</description>
+    <bounds min-lat="4.63676" min-lon="-74.08104" max-lat="4.63716" max-lon="-74.08039"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Closed OSM Notes layer</name>
+    <id>ac3-osm-notes-notesclosed</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/osm_notes/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=notesclosed&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">OSM Notes</attribution-text>
+    <bounds min-lat="-90.00000" min-lon="-180.00000" max-lat="90.00000" max-lon="180.00000"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Open OSM Notes layer</name>
+    <id>ac3-osm-notes-notesopen</id>
+    <type>wms</type>
+    <url><![CDATA[https://geoserver.osm.lat/geoserver/osm_notes/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=notesopen&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}]]></url>
+    <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
+    <category>qa</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">OSM Notes</attribution-text>
+    <bounds min-lat="-85.56780" min-lon="-179.99728" max-lat="85.05479" max-lon="179.92222"/>
+  </entry>
+</imagery>
