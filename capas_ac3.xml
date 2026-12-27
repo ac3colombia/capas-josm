@@ -653,6 +653,7 @@
     <projections><code>EPSG:4326</code><code>EPSG:3857</code><code>EPSG:4686</code></projections>
     <category>other</category>
     <country-code>CO</country-code>
+    <bounds min-lat="-4.27164" min-lon="-79.13231" max-lat="12.17952" max-lon="-66.70563"/>
   </entry>
   <entry overlay="true">
     <name>AC3 · IGAC-2022-DrenajeSencillo</name>
