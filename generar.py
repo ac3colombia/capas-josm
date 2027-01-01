@@ -27,6 +27,23 @@ ORTO = [  # capa, nombre, categoría, licencia, nota
 ]
 
 
+# Relieve propio de AC3 (Copernicus DEM GLO-30) en Martin, teselas.ac3.org.co. Toda Colombia. Teselas PNG de 256 px.
+RELIEVE_URL = "https://teselas.ac3.org.co/%s/{zoom}/{x}/{y}"
+COPERNICUS = ("produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 "
+              "provided under COPERNICUS by the European Union and ESA; all rights reserved")
+COPERNICUS_URL = "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+RELIEVE = [  # capa, nombre, zoom mínimo, zoom máximo, nota
+    ("relieve_sombreado", "Relieve - Sombreado (Copernicus DEM 30 m)", 5, 13,
+     "Sombreado transparente para poner encima de la foto."),
+    ("relieve_curvas", "Relieve - Curvas de nivel (Copernicus DEM 30 m)", 9, 13,
+     "Curvas cada 250 m (z9-10), 100 m (z11), 50 m (z12) y 25 m (z13); las gruesas son las maestras. Calculadas por AC3, suavizadas."),
+]
+RELIEVE_AVISO = ("Es un modelo de SUPERFICIE: incluye copas de árboles y edificios, no solo el suelo. "
+                 "Sirve de referencia para ubicarse; no copies alturas ni curvas a OSM [!] (la licencia exige que quien reciba los datos "
+                 "cumpla sus condiciones; falta confirmar que sea compatible con la ODbL). "
+                 "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.")
+
+
 def zoom_de_escala(esc):  # escala máxima de GeoServer -> zoom mínimo aproximado (tesela de 256 px)
     z = 0
     while 559082264 / (2 ** z) > esc and z < 24: z += 1
@@ -37,7 +54,7 @@ def main():
     req = urllib.request.Request(CAPS, headers={"User-Agent": UA})
     raiz = ET.fromstring(urllib.request.urlopen(req, timeout=120).read())
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<!-- Generado por generar.py el %s desde el GeoServer de osm.lat y el proxy de ortofotos de AC3. No editar a mano. -->'
+           '<!-- Generado por generar.py el %s desde el GeoServer de osm.lat, el proxy de ortofotos y el relieve de AC3. No editar a mano. -->'
            % datetime.date.today().isoformat(),
            '<imagery xmlns="http://josm.openstreetmap.de/maps-1.0">']
     n = 0
@@ -91,6 +108,22 @@ def main():
                 "    <description lang=\"es\">%s Copia en caché de AC3; contacto@ac3.org.co.</description>" % html.escape(nota),
                 "    <max-zoom>22</max-zoom>",
                 '    <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>',
+                "  </entry>"]
+        n += 1
+    for capa, nom, zmin, zmax, nota in RELIEVE:
+        out += ["  <entry overlay=\"true\">",
+                "    <name>AC3 · %s</name>" % html.escape(nom),
+                "    <id>ac3-%s</id>" % capa.replace("_", "-"),
+                "    <type>tms</type>",
+                "    <url><![CDATA[%s]]></url>" % (RELIEVE_URL % capa),
+                "    <category>elevation</category>",
+                "    <country-code>CO</country-code>",
+                "    <attribution-text mandatory=\"true\">%s</attribution-text>" % html.escape(COPERNICUS),
+                "    <attribution-url>%s</attribution-url>" % COPERNICUS_URL,
+                "    <description lang=\"es\">%s</description>" % html.escape(nota + " " + RELIEVE_AVISO),
+                "    <min-zoom>%d</min-zoom>" % zmin,
+                "    <max-zoom>%d</max-zoom>" % zmax,
+                '    <bounds min-lat="-4.30000" min-lon="-82.00000" max-lat="16.50000" max-lon="-66.80000"/>',
                 "  </entry>"]
         n += 1
     out.append("</imagery>")

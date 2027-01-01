@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Generado por generar.py el 2026-12-27 desde el GeoServer de osm.lat y el proxy de ortofotos de AC3. No editar a mano. -->
+<!-- Generado por generar.py el 2027-01-01 desde el GeoServer de osm.lat, el proxy de ortofotos y el relieve de AC3. No editar a mano. -->
 <imagery xmlns="http://josm.openstreetmap.de/maps-1.0">
   <entry>
     <name>AC3 · FlyNorth-ValleDelCauca</name>
@@ -958,5 +958,33 @@
     <description lang="es">Licencia no comercial: NO se puede trazar en OSM. Solo para comparar. Copia en caché de AC3; contacto@ac3.org.co.</description>
     <max-zoom>22</max-zoom>
     <bounds min-lat="3.72000" min-lon="-74.45000" max-lat="4.84000" max-lon="-73.98000"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Relieve - Sombreado (Copernicus DEM 30 m)</name>
+    <id>ac3-relieve-sombreado</id>
+    <type>tms</type>
+    <url><![CDATA[https://teselas.ac3.org.co/relieve_sombreado/{zoom}/{x}/{y}]]></url>
+    <category>elevation</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved</attribution-text>
+    <attribution-url>https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM</attribution-url>
+    <description lang="es">Sombreado transparente para poner encima de la foto. Es un modelo de SUPERFICIE: incluye copas de árboles y edificios, no solo el suelo. Sirve de referencia para ubicarse; no copies alturas ni curvas a OSM [!] (la licencia exige que quien reciba los datos cumpla sus condiciones; falta confirmar que sea compatible con la ODbL). The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</description>
+    <min-zoom>5</min-zoom>
+    <max-zoom>13</max-zoom>
+    <bounds min-lat="-4.30000" min-lon="-82.00000" max-lat="16.50000" max-lon="-66.80000"/>
+  </entry>
+  <entry overlay="true">
+    <name>AC3 · Relieve - Curvas de nivel (Copernicus DEM 30 m)</name>
+    <id>ac3-relieve-curvas</id>
+    <type>tms</type>
+    <url><![CDATA[https://teselas.ac3.org.co/relieve_curvas/{zoom}/{x}/{y}]]></url>
+    <category>elevation</category>
+    <country-code>CO</country-code>
+    <attribution-text mandatory="true">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved</attribution-text>
+    <attribution-url>https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM</attribution-url>
+    <description lang="es">Curvas cada 250 m (z9-10), 100 m (z11), 50 m (z12) y 25 m (z13); las gruesas son las maestras. Calculadas por AC3, suavizadas. Es un modelo de SUPERFICIE: incluye copas de árboles y edificios, no solo el suelo. Sirve de referencia para ubicarse; no copies alturas ni curvas a OSM [!] (la licencia exige que quien reciba los datos cumpla sus condiciones; falta confirmar que sea compatible con la ODbL). The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</description>
+    <min-zoom>9</min-zoom>
+    <max-zoom>13</max-zoom>
+    <bounds min-lat="-4.30000" min-lon="-82.00000" max-lat="16.50000" max-lon="-66.80000"/>
   </entry>
 </imagery>
